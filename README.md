@@ -44,7 +44,7 @@ Waypoint uses a **"Layered Surface" Architecture**. Unlike toolkit-based gadgets
 
 ### Architecture & Workflow:
 
-<img width="1693" height="929" alt="Image" src="<ARCH_DIAGRAM_URL>" />
+<img width="1672" height="941" alt="Waypoint architecture diagram" src="assets/architecture-diagram.png" />
 
 *High-level system architecture showing the flow from stored settings through date maths and Pillow compositing to the layered Win32 surface*
 
