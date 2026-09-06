@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; background: #000; }
+    a { color: #9aa1ac; } a:hover { color: #c5cad3; }
+  </style>
+</helmet>
+
+<div style="position:relative; width:880px; height:560px; background:#000; overflow:hidden; font-family:'Segoe UI Variable Text','Segoe UI',system-ui,sans-serif;">
+
+  <div style="position:absolute; inset:0; background:radial-gradient(120% 90% at 32% 8%, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 58%); pointer-events:none;"></div>
+  <div style="position:absolute; left:-60px; top:150px; width:620px; height:620px; border-radius:50%; background:radial-gradient(closest-side, rgba(255,255,255,0.035) 0%, rgba(255,255,255,0) 72%); pointer-events:none;"></div>
+
+  <div style="position:absolute; left:44px; top:38px; display:flex; align-items:center; gap:12px;">
+    <div style="width:26px; height:26px; border-radius:13px; border:1px solid rgba(255,255,255,0.22); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:600; color:#c5cad3;">B</div>
+    <div style="font-size:13px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#c5cad3;">Frameless</div>
+    <div style="font-size:12px; letter-spacing:0.06em; color:#5e636c;">— no card at all</div>
+  </div>
+
+  <!-- type sitting directly on the wallpaper, shown at 2x -->
+  <div style="position:absolute; left:96px; top:104px; width:688px; height:392px; display:flex; flex-direction:column; align-items:center; justify-content:center;">
+    <div style="font-family:'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif; font-weight:250; font-size:196px; line-height:0.84; letter-spacing:-0.028em; color:#F2F4F7; text-shadow:0 2px 30px rgba(0,0,0,0.95), 0 1px 4px rgba(0,0,0,0.8);">297</div>
+    <div style="height:30px;"></div>
+    <div style="display:flex; align-items:center; gap:20px;">
+      <div style="width:44px; height:1px; background:linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.28) 100%);"></div>
+      <div style="font-size:20px; font-weight:500; letter-spacing:0.34em; text-indent:0.34em; color:#98A0AB; text-shadow:0 1px 12px rgba(0,0,0,0.9);">DAYS</div>
+      <div style="width:44px; height:1px; background:linear-gradient(90deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0) 100%);"></div>
+    </div>
+    <div style="height:22px;"></div>
+    <div style="font-size:18px; font-weight:400; letter-spacing:0.22em; text-indent:0.22em; color:#6B7079; text-shadow:0 1px 12px rgba(0,0,0,0.9);">UNTIL JUNE 30, 2027</div>
+  </div>
+
+  <div style="position:absolute; left:44px; right:44px; bottom:34px; display:flex; flex-direction:column; gap:7px;">
+    <div style="font-size:14px; line-height:1.45; color:#9aa1ac;">The card disappears and the type sits straight on the wallpaper, held together by a soft shadow and two hairlines. This is the option that stops looking like a program on your desktop and starts looking like part of it.</div>
+    <div style="font-size:13px; line-height:1.45; color:#5e636c;">Trade-off: legibility now depends on the wallpaper underneath it — fine on yours, poor on a busy or light one. It also loses its visible grab handle, so dragging needs an invisible hit area and the hover state has to do more work.</div>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

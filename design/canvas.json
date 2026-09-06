@@ -1,0 +1,33 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html",       "x": 0,    "y": 0,   "w": 880, "h": 560, "title": "A · Refined" },
+    { "file": "DirectionB.dc.html", "x": 960,  "y": 0,   "w": 880, "h": 560, "title": "B · Frameless" },
+    { "file": "DirectionC.dc.html", "x": 1920, "y": 0,   "w": 880, "h": 560, "title": "C · Editorial" },
+    { "file": "DirectionD.dc.html", "x": 2880, "y": 0,   "w": 880, "h": 560, "title": "D · Dial" },
+    { "file": "States.dc.html",     "x": 0,    "y": 680, "w": 880, "h": 660, "title": "A · States, actual size" }
+  ],
+  "annotations": [
+    {
+      "id": "brief",
+      "x": 0,
+      "y": -230,
+      "w": 620,
+      "text": "Four ways to improve the countdown widget.\n\nEvery value here is lifted from widget/theme.py, so these are not a re-skin — same graphite material, same Segoe UI Variable Light Display number, same edge falloff. What changes is layout, hierarchy and what the card is willing to tell you.\n\nA is the recommendation: smallest change, biggest gain. B is the boldest. Pick one and I will build it."
+    },
+    {
+      "id": "shared",
+      "x": 3840,
+      "y": 0,
+      "w": 300,
+      "text": "Shared by all four\n\n· DAYS drops from semibold/0.42em to medium/0.30em — it was competing with the number\n· An elapsed rail, so the card answers \"how far in am I?\" not just \"how long left?\"\n· A brighter final week and a dimmer after-state\n\nAll four are drawable in Pillow with what render.py already does. No new dependency."
+    },
+    {
+      "id": "scale",
+      "x": 960,
+      "y": 680,
+      "w": 300,
+      "text": "Judge size on the States board, not the direction boards.\n\nThe four directions are drawn at 2× so the hairlines are visible. States is 1:1 — that is the real thing on your screen."
+    }
+  ],
+  "launch": { "view": "canvas" }
+}

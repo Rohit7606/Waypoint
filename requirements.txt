@@ -1,0 +1,5 @@
+# Runtime dependency. Everything else is the Windows API via ctypes.
+pillow>=9.0
+
+# Only needed to build a standalone .exe (see build.bat):
+#   pyinstaller>=6.0

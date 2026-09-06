@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; background: #000; }
+    a { color: #9aa1ac; } a:hover { color: #c5cad3; }
+  </style>
+</helmet>
+
+<div style="position:relative; width:880px; height:560px; background:#000; overflow:hidden; font-family:'Segoe UI Variable Text','Segoe UI',system-ui,sans-serif;">
+
+  <div style="position:absolute; inset:0; background:radial-gradient(120% 90% at 32% 8%, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 58%); pointer-events:none;"></div>
+
+  <div style="position:absolute; left:44px; top:38px; display:flex; align-items:center; gap:12px;">
+    <div style="width:26px; height:26px; border-radius:13px; border:1px solid rgba(255,255,255,0.22); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:600; color:#c5cad3;">C</div>
+    <div style="font-size:13px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#c5cad3;">Editorial</div>
+    <div style="font-size:12px; letter-spacing:0.06em; color:#5e636c;">— wide, asymmetric, more to read</div>
+  </div>
+
+  <!-- widget, shown at 2x: 420x160 logical -->
+  <div style="position:absolute; left:20px; top:150px; width:840px; height:320px; border-radius:48px; background:linear-gradient(180deg, rgba(33,34,39,0.933) 0%, rgba(8,8,10,0.973) 100%); box-shadow:0 18px 34px rgba(0,0,0,0.52), 0 4px 10px rgba(0,0,0,0.31); overflow:hidden;">
+
+    <div style="position:absolute; left:-8%; top:-58%; width:116%; height:120%; background:radial-gradient(closest-side, rgba(214,222,236,0.085) 0%, rgba(214,222,236,0) 70%); pointer-events:none;"></div>
+    <div style="position:absolute; inset:0; border-radius:48px; padding:1px; background:linear-gradient(180deg, rgba(255,255,255,0.165) 0%, rgba(255,255,255,0.035) 100%); -webkit-mask:linear-gradient(#000,#000) content-box, linear-gradient(#000,#000); -webkit-mask-composite:xor; mask-composite:exclude; pointer-events:none;"></div>
+
+    <div style="position:absolute; inset:0; display:flex; align-items:center; gap:52px; padding:0 64px;">
+      <div style="font-family:'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif; font-weight:300; font-size:150px; line-height:0.82; letter-spacing:-0.026em; background:linear-gradient(180deg,#FAFBFD 0%,#C5CAD3 100%); -webkit-background-clip:text; background-clip:text; color:transparent;">297</div>
+
+      <div style="width:1px; align-self:stretch; margin:52px 0; background:linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.13) 45%, rgba(255,255,255,0) 100%);"></div>
+
+      <div style="display:flex; flex-direction:column; gap:16px; flex-grow:1;">
+        <div style="font-size:19px; font-weight:500; letter-spacing:0.28em; text-indent:0.28em; color:#7c838e;">DAYS REMAINING</div>
+        <div style="font-size:26px; font-weight:400; letter-spacing:0.01em; color:#C5CAD3;">30 June 2027</div>
+        <div style="display:flex; align-items:center; gap:14px; font-size:17px; letter-spacing:0.10em; color:#5e636c;">
+          <span>42 WEEKS</span>
+          <span style="width:3px; height:3px; border-radius:2px; background:#3d4148;"></span>
+          <span>9 MONTHS</span>
+          <span style="width:3px; height:3px; border-radius:2px; background:#3d4148;"></span>
+          <span>36% DONE</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="position:absolute; left:64px; right:64px; bottom:0; height:3px; border-radius:2px; background:rgba(255,255,255,0.055); overflow:hidden;">
+      <div style="width:36%; height:100%; border-radius:2px; background:linear-gradient(90deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.34) 100%);"></div>
+    </div>
+  </div>
+
+  <div style="position:absolute; left:44px; right:44px; bottom:34px; display:flex; flex-direction:column; gap:7px;">
+    <div style="font-size:14px; line-height:1.45; color:#9aa1ac;">A wider, shorter card that reads left-to-right like a masthead. The number keeps its scale, and the space freed up on the right carries the units people actually convert to in their heads — weeks, months, percent done.</div>
+    <div style="font-size:13px; line-height:1.45; color:#5e636c;">Trade-off: it is the busiest of the four and the widest footprint (420&#215;160 vs 344&#215;196). If the appeal of this widget is that it says one number and nothing else, this direction argues against that.</div>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    body { margin: 0; background: #000; }
+    a { color: #9aa1ac; } a:hover { color: #c5cad3; }
+  </style>
+</helmet>
+
+<div style="position:relative; width:880px; height:660px; background:#000; overflow:hidden; font-family:'Segoe UI Variable Text','Segoe UI',system-ui,sans-serif;">
+
+  <div style="position:absolute; inset:0; background:radial-gradient(120% 90% at 32% 6%, rgba(255,255,255,0.045) 0%, rgba(255,255,255,0) 58%); pointer-events:none;"></div>
+
+  <div style="position:absolute; left:44px; top:38px; display:flex; flex-direction:column; gap:8px;">
+    <div style="font-size:13px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#c5cad3;">Direction A · every state, actual size</div>
+    <div style="font-size:13px; color:#5e636c;">Shown 1:1. This is how big it really is on your 2880&#215;1800 display — zoom the canvas to 100% to judge it honestly.</div>
+  </div>
+
+  <div style="position:absolute; left:44px; top:132px; right:44px; display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:56px 48px;">
+
+    <div style="display:flex; flex-direction:column; gap:12px;">
+      <div style="font-size:11px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#6b7079;">Counting down</div>
+      <div style="position:relative; width:344px; height:196px; border-radius:28px; background:linear-gradient(180deg, rgba(33,34,39,0.933) 0%, rgba(8,8,10,0.973) 100%); box-shadow:0 9px 17px rgba(0,0,0,0.52), 0 2px 5px rgba(0,0,0,0.31); overflow:hidden;">
+        <div style="position:absolute; left:-12%; top:-58%; width:124%; height:120%; background:radial-gradient(closest-side, rgba(214,222,236,0.09) 0%, rgba(214,222,236,0) 70%);"></div>
+        <div style="position:absolute; inset:0; border-radius:28px; padding:1px; background:linear-gradient(180deg, rgba(255,255,255,0.165) 0%, rgba(255,255,255,0.035) 100%); -webkit-mask:linear-gradient(#000,#000) content-box, linear-gradient(#000,#000); -webkit-mask-composite:xor; mask-composite:exclude;"></div>
+        <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding-bottom:4px;">
+          <div style="font-family:'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif; font-weight:300; font-size:86px; line-height:0.84; letter-spacing:-0.022em; background:linear-gradient(180deg,#FAFBFD 0%,#C5CAD3 100%); -webkit-background-clip:text; background-clip:text; color:transparent;">297</div>
+          <div style="height:14px;"></div>
+          <div style="font-size:10.5px; font-weight:500; letter-spacing:0.30em; text-indent:0.30em; color:#7c838e;">DAYS</div>
+          <div style="height:14px;"></div>
+          <div style="font-size:10px; font-weight:400; letter-spacing:0.20em; text-indent:0.20em; color:#5e636c;">UNTIL JUNE 30, 2027</div>
+        </div>
+        <div style="position:absolute; left:28px; right:28px; bottom:0; height:2px; border-radius:1px; background:rgba(255,255,255,0.055); overflow:hidden;">
+          <div style="width:36%; height:100%; border-radius:1px; background:linear-gradient(90deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.34) 100%);"></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:12px;">
+      <div style="font-size:11px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#6b7079;">Final week · number brightens</div>
+      <div style="position:relative; width:344px; height:196px; border-radius:28px; background:linear-gradient(180deg, rgba(38,39,45,0.933) 0%, rgba(8,8,10,0.973) 100%); box-shadow:0 9px 17px rgba(0,0,0,0.52), 0 2px 5px rgba(0,0,0,0.31); overflow:hidden;">
+        <div style="position:absolute; left:-12%; top:-58%; width:124%; height:120%; background:radial-gradient(closest-side, rgba(214,222,236,0.13) 0%, rgba(214,222,236,0) 70%);"></div>
+        <div style="position:absolute; inset:0; border-radius:28px; padding:1px; background:linear-gradient(180deg, rgba(255,255,255,0.24) 0%, rgba(255,255,255,0.045) 100%); -webkit-mask:linear-gradient(#000,#000) content-box, linear-gradient(#000,#000); -webkit-mask-composite:xor; mask-composite:exclude;"></div>
+        <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding-bottom:4px;">
+          <div style="font-family:'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif; font-weight:300; font-size:86px; line-height:0.84; letter-spacing:-0.022em; background:linear-gradient(180deg,#FFFFFF 0%,#DDE2EA 100%); -webkit-background-clip:text; background-clip:text; color:transparent;">6</div>
+          <div style="height:14px;"></div>
+          <div style="font-size:10.5px; font-weight:500; letter-spacing:0.30em; text-indent:0.30em; color:#98A0AB;">DAYS</div>
+          <div style="height:14px;"></div>
+          <div style="font-size:10px; font-weight:400; letter-spacing:0.20em; text-indent:0.20em; color:#6b7079;">UNTIL JUNE 30, 2027</div>
+        </div>
+        <div style="position:absolute; left:28px; right:28px; bottom:0; height:2px; border-radius:1px; background:rgba(255,255,255,0.055); overflow:hidden;">
+          <div style="width:97%; height:100%; border-radius:1px; background:linear-gradient(90deg, rgba(255,255,255,0.14) 0%, rgba(255,255,255,0.52) 100%);"></div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:12px;">
+      <div style="font-size:11px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#6b7079;">The day itself</div>
+      <div style="position:relative; width:344px; height:196px; border-radius:28px; background:linear-gradient(180deg, rgba(40,41,47,0.933) 0%, rgba(9,9,11,0.973) 100%); box-shadow:0 9px 17px rgba(0,0,0,0.52), 0 2px 5px rgba(0,0,0,0.31); overflow:hidden;">
+        <div style="position:absolute; left:-12%; top:-58%; width:124%; height:120%; background:radial-gradient(closest-side, rgba(214,222,236,0.15) 0%, rgba(214,222,236,0) 70%);"></div>
+        <div style="position:absolute; inset:0; border-radius:28px; padding:1px; background:linear-gradient(180deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0.05) 100%); -webkit-mask:linear-gradient(#000,#000) content-box, linear-gradient(#000,#000); -webkit-mask-composite:xor; mask-composite:exclude;"></div>
+        <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding-bottom:4px;">
+          <div style="font-family:'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif; font-weight:250; font-size:56px; line-height:0.86; letter-spacing:0.02em; background:linear-gradient(180deg,#FFFFFF 0%,#D8DDE5 100%); -webkit-background-clip:text; background-clip:text; color:transparent;">TODAY</div>
+          <div style="height:20px;"></div>
+          <div style="font-size:10px; font-weight:400; letter-spacing:0.20em; text-indent:0.20em; color:#6b7079;">JUNE 30, 2027</div>
+        </div>
+        <div style="position:absolute; left:28px; right:28px; bottom:0; height:2px; border-radius:1px; background:linear-gradient(90deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0.58) 100%);"></div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:12px;">
+      <div style="font-size:11px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#6b7079;">After · counting up, dimmed</div>
+      <div style="position:relative; width:344px; height:196px; border-radius:28px; background:linear-gradient(180deg, rgba(28,29,33,0.933) 0%, rgba(8,8,10,0.973) 100%); box-shadow:0 9px 17px rgba(0,0,0,0.52), 0 2px 5px rgba(0,0,0,0.31); overflow:hidden;">
+          <div style="position:absolute; left:-12%; top:-58%; width:124%; height:120%; background:radial-gradient(closest-side, rgba(214,222,236,0.06) 0%, rgba(214,222,236,0) 70%);"></div>
+        <div style="position:absolute; inset:0; border-radius:28px; padding:1px; background:linear-gradient(180deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.03) 100%); -webkit-mask:linear-gradient(#000,#000) content-box, linear-gradient(#000,#000); -webkit-mask-composite:xor; mask-composite:exclude;"></div>
+        <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; padding-bottom:4px;">
+          <div style="font-family:'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif; font-weight:300; font-size:86px; line-height:0.84; letter-spacing:-0.022em; background:linear-gradient(180deg,#C9CED6 0%,#8E949E 100%); -webkit-background-clip:text; background-clip:text; color:transparent;">14</div>
+          <div style="height:14px;"></div>
+          <div style="font-size:10.5px; font-weight:500; letter-spacing:0.30em; text-indent:0.30em; color:#6b7079;">DAYS</div>
+          <div style="height:14px;"></div>
+          <div style="font-size:10px; font-weight:400; letter-spacing:0.20em; text-indent:0.20em; color:#4f545c;">SINCE JUNE 30, 2027</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="position:absolute; left:44px; right:44px; bottom:30px; font-size:13px; line-height:1.45; color:#5e636c;">The two middle states are new. Nothing changes hue — the widget stays monochrome — but the last week lifts the number to pure white, opens the edge highlight and warms the ambient wash, so the card quietly gains presence exactly when it matters. After the date it does the reverse and settles back.</div>
+
+</div>
+</x-dc>
+</body>
+</html>
