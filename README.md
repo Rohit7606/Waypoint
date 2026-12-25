@@ -1,13 +1,10 @@
 [![Waypoint for Windows. The Editorial layout shows 297 days until 30 June 2027 and 44% of the wait complete.](docs/assets/waypoint.png)](docs/assets/waypoint.png)
 
+# Waypoint
+
 **Waypoint** keeps one date in view on your Windows desktop. It counts down in calendar days, shows **TODAY** when the date arrives, then counts the days since.
 
-[![Windows](docs/assets/windows.svg)](widget/w32.py)
-[![Python](docs/assets/python.svg)](main.py)
-[![Pillow](docs/assets/pillow.svg)](requirements.txt)
-[![PyInstaller](docs/assets/build.svg)](build.bat)
-
-[Get started](#get-started) · [Layouts](#layouts) · [How it works](#how-it-works) · [Build and test](#build-and-test)
+[![Windows](docs/assets/windows.svg)](widget/w32.py) [![Python](docs/assets/python.svg)](main.py) [![Pillow](docs/assets/pillow.svg)](requirements.txt) [![PyInstaller](docs/assets/build.svg)](build.bat)
 
 ## Get started
 
@@ -47,11 +44,11 @@ Stacked centres the number above the date. Compare the compact, standard and lar
 
 ## How it works
 
-[Countdown](widget/countdown.py) compares the target with the computer’s local date. Changing the target starts a new progress interval. Waypoint checks the date at least every five minutes while running, schedules a check just after midnight and responds to clock changes and wake events.
+The [countdown](widget/countdown.py) compares the target with the computer’s local date. Changing the target starts a new progress interval. Waypoint checks the date at least every five minutes while running, schedules a check just after midnight and responds to clock changes and wake events.
 
-[Pillow](widget/render.py) draws the card. [Win32](widget/w32.py) displays it as a transparent window through Python’s `ctypes`. The [animation timer](widget/app.py) stops when transitions finish unless ambient glow is active.
+Pillow draws the card. Win32 displays it as a transparent window through Python’s `ctypes`. The [animation timer](widget/app.py) stops when transitions finish unless ambient glow is active.
 
-Waypoint works offline. It saves [settings](widget/config.py) in `%APPDATA%\Waypoint\settings.json`. The optional sign-in setting uses the current user’s Windows Run key.
+Waypoint works offline. It saves settings in `%APPDATA%\Waypoint\settings.json`. The optional sign-in setting uses the current user’s Windows Run key.
 
 ## Build and test
 
