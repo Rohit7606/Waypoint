@@ -12,9 +12,7 @@ cd /d "%~dp0"
 set MODE=--onedir
 if /i "%~1"=="onefile" set MODE=--onefile
 
-echo Generating icon...
-python tools\make_icon.py || goto :err
-
+REM Use the checked-in icon so builds leave the source tree unchanged.
 echo Building (%MODE%)...
 python -m PyInstaller ^
   %MODE% ^

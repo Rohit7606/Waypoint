@@ -103,7 +103,8 @@ class Countdown:
         weeks = self.days // 7
         months = abs(_whole_months(min(self.as_of, self.target),
                                    max(self.as_of, self.target)))
-        pct = int(round(self.progress * 100))
+        # Rounding a long countdown can otherwise show 100% a day early.
+        pct = min(99, round(self.progress * 100))
         # A part that has counted down to zero is noise, not information:
         # "0 WEEKS · 0 MONTHS · 99% DONE" in the last week says nothing.
         parts = []

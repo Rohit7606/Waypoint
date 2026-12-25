@@ -9,6 +9,7 @@ import datetime as dt
 import json
 import os
 import sys
+import tempfile
 from ctypes import wintypes
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -21,11 +22,9 @@ PASS, FAIL = [], []
 
 # Run against a throwaway settings file: the suite mutates position, size,
 # layer and target, and it has no business editing the real one.
-_TMP = os.path.join(os.environ.get("TEMP", "."), "countdown-selftest")
-os.makedirs(_TMP, exist_ok=True)
+_TEMP_DIR = tempfile.TemporaryDirectory(prefix="waypoint-test-")
+_TMP = _TEMP_DIR.name
 _TMP_SETTINGS = os.path.join(_TMP, "settings.json")
-if os.path.exists(_TMP_SETTINGS):
-    os.remove(_TMP_SETTINGS)
 config.config_dir = lambda: _TMP
 config.config_path = lambda: _TMP_SETTINGS
 
@@ -59,7 +58,7 @@ def main():
           "JUNE 30, 2027" in Countdown(dt.date(2026, 1, 1)).caption,
           Countdown(dt.date(2026, 1, 1)).caption)
     check("day count is derived, not stored",
-          Countdown(dt.date.today()).days == (dt.date(2027, 6, 30) - dt.date.today()).days)
+          Countdown(dt.date.today()).days == abs((countdown.DEFAULT_TARGET - dt.date.today()).days))
     ms = countdown.ms_until_next_local_midnight(dt.datetime(2026, 9, 5, 23, 59, 30))
     check("midnight scheduling", 29000 < ms <= 30500, f"{ms} ms")
 
@@ -137,7 +136,7 @@ def main():
     a._command(A.ID_AMBIENT)
     check("ambient toggles", a.settings["ambient"] is True)
     a._command(A.ID_AMBIENT)
-    check("ambient default is off (0% CPU at rest)", a.settings["ambient"] is False)
+    check("ambient default is off", a.settings["ambient"] is False)
 
     a._command(A.ID_LAYER["top"])
     a._command(A.ID_HIDE)
