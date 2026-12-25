@@ -21,7 +21,7 @@ DEFAULTS = {
     "target": "2027-06-30",  # ISO date the widget counts to
     "start": None,          # ISO date the countdown was set; drives progress
     "layer": "top",         # top | normal | desktop  (see LAYERS)
-    "ambient": False,       # slow drifting highlight; off => 0% CPU at rest
+    "ambient": False,       # slow drifting highlight; off by default
     "hidden": False,        # widget hidden to tray
 }
 
@@ -73,7 +73,14 @@ class Settings(dict):
             self["size"] = "standard"
         if self.get("layout") not in LAYOUTS:
             self["layout"] = "editorial"
-        if self.get("layer") not in LAYERS:
+        # A partial or malformed position cannot be passed to Win32.
+        if not all(type(v) is int and -(2**31) <= v < 2**31
+                   for v in (self["x"], self["y"])):
+            self["x"] = self["y"] = None
+        for key in ("ambient", "hidden"):
+            if not isinstance(self[key], bool):
+                self[key] = DEFAULTS[key]
+        if data.get("layer") not in LAYERS:
             # Migrate settings written before the three-way layer choice.
             self["layer"] = "normal" if data.get("always_on_top") is False else "top"
         return self
@@ -87,12 +94,9 @@ class Settings(dict):
         the dial measure from. Seeded on first run."""
         import datetime as _dt
         from .countdown import parse_date
-        raw = self.get("start")
-        if not raw:
-            today = _dt.date.today()
-            self["start"] = today.isoformat()
-            return today
-        return parse_date(raw, _dt.date.today())
+        start = parse_date(self.get("start"), _dt.date.today())
+        self["start"] = start.isoformat()
+        return start
 
     def set_target_date(self, date):
         """Changing the target restarts the countdown, so the origin moves
